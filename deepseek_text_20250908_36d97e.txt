@@ -1,0 +1,11 @@
+APP: Personal Task Manager
+
+SCREENS:
+1. Home Screen - Task list dikhayega
+2. Add Task Screen - Naya task add karne ke liye
+3. Settings - App settings
+
+FEATURES:
+- Task add/delete/edit
+- Task complete mark karna
+- Data phone memory mein save karna
